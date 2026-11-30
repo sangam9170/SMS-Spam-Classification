@@ -35,7 +35,7 @@ The dataset contains two categories: ham and spam.
 - Pandas
 - NumPy
 - Scikit-learn
-- NLTK / Regular Expressions (as used in preprocessing)
+- NLTK / Regular Expressions (used in preprocessing)
 - Matplotlib
 - Seaborn
 - Streamlit
